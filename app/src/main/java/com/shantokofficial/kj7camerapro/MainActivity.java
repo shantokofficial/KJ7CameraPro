@@ -180,7 +180,7 @@ public class MainActivity extends ComponentActivity {
             return;
         }
         exposureIndex = Math.max(minExposure, Math.min(maxExposure, exposureIndex + delta));
-        cameraController.setExposureCompensationIndex(exposureIndex);
+        cameraController.getCameraControl().setExposureCompensationIndex(exposureIndex);
         updateExposureText();
     }
 
