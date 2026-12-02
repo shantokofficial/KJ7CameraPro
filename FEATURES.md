@@ -7,7 +7,7 @@ The project starts with a CameraX-based baseline. A feature is only considered s
 | Camera preview and JPEG capture | Initial implementation | CameraX; test on physical devices |
 | Front/back camera | Initial implementation | Depends on camera availability |
 | Flash Off/Auto/On | Initial implementation | Back-camera flash may be required |
-| Zoom, exposure compensation | Planned | Must respect Camera2/CameraX ranges |
+| Zoom, exposure compensation | Implemented in UI | CameraX linear zoom and device-reported exposure compensation range; requires device validation |
 | Manual ISO, shutter, focus, white balance | Planned | Requires supported Camera2 hardware levels and ranges |
 | RAW/DNG | Planned | Requires RAW-capable camera and DNG pipeline |
 | HDR multi-frame / Night mode | Planned | Requires a real multi-frame pipeline; not equivalent to a filter |
