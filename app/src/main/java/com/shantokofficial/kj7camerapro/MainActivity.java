@@ -19,7 +19,6 @@ import androidx.camera.core.CameraInfo;
 import androidx.camera.core.CameraSelector;
 import androidx.camera.core.ImageCapture;
 import androidx.camera.core.ImageCaptureException;
-import androidx.camera.core.ZoomState;
 import androidx.camera.view.CameraController;
 import androidx.camera.view.LifecycleCameraController;
 import androidx.camera.view.PreviewView;
@@ -165,7 +164,7 @@ public class MainActivity extends ComponentActivity {
         minExposure = info.getExposureState().getExposureCompensationRange().getLower();
         maxExposure = info.getExposureState().getExposureCompensationRange().getUpper();
         exposureIndex = Math.max(minExposure, Math.min(maxExposure, exposureIndex));
-        cameraController.setExposureCompensationIndex(exposureIndex);
+        cameraController.getCameraControl().setExposureCompensationIndex(exposureIndex);
         updateExposureText();
     }
 
